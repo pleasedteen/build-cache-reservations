@@ -1,0 +1,20 @@
+{
+  "name": "build-output-cache",
+  "version": "1.0.0",
+  "private": true,
+  "description": "多构建进程共用的本地持久化字节额度缓存（本地文件存储，零运行时依赖）",
+  "type": "module",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node scripts/run-tests.mjs",
+    "test:native": "TEST_RUN_MODE=native node scripts/run-tests.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
